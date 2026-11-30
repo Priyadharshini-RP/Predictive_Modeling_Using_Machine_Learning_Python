@@ -1,0 +1,12 @@
+BEST MODEL: Logistic Regression\n\n               precision    recall  f1-score   support
+
+Not Purchased       0.73      0.96      0.83        23
+    Purchased       0.83      0.38      0.53        13
+
+     accuracy                           0.75        36
+    macro avg       0.78      0.67      0.68        36
+ weighted avg       0.77      0.75      0.72        36
+\nMODEL COMPARISON\n              Model  Accuracy  Precision   Recall  F1_Score  ROC_AUC
+Logistic Regression  0.750000   0.833333 0.384615  0.526316 0.809365
+      Decision Tree  0.694444   0.600000 0.461538  0.521739 0.745819
+      Random Forest  0.722222   0.714286 0.384615  0.500000 0.725753
